@@ -1,20 +1,20 @@
-Name : Joshmitha Tammareddy
+### Name : Joshmitha Tammareddy
 
-Class Id  : 27
+### Class Id  : 27
 
-mail : jtgc3@mail.umkc.edu
+### mail : jtgc3@mail.umkc.edu
 
 **********
 
-Topic : Cloudera/Hue
+### Topic : Cloudera/Hue
 
-Task : Visualization of Hadoop file with Hue
+### Task : Visualization of Hadoop file with Hue
 
-Configurations :  
+### Configurations :  
 
-Features : Hadoop , Hive
+### Features : Hadoop , Hive
 
-Input : 
+### Input : 
 
 1. There are 2 text files as the input files, Shakespeare and word.
 
@@ -39,8 +39,10 @@ Input :
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%201/Documentation/Screen%20Shot%202019-08-23%20at%206.02.33%20PM.png?raw=true)
 
+*****************************
 
-Output : 
+
+### Output : 
 
 In the cloudera browser hue is opened and the user id and pwd is cloudera. After opening it in the files we select the file we need to visualize. Here I selected the output.txt to visualize it .
 
@@ -49,8 +51,5 @@ In the cloudera browser hue is opened and the user id and pwd is cloudera. After
 
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%201/Documentation/Screen%20Shot%202019-08-23%20at%206.06.14%20PM.png?raw=true)
-
-
-
 
 
