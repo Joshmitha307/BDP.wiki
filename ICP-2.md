@@ -37,9 +37,6 @@ Here it only reads the words starting  with a and increases its count based on t
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%202/Documentation/2l.JPG?raw=true)
 
-This is the operation happening from mapping to reducing
-
-![](https://github.com/Joshmitha307/BDP/blob/master/ICP%202/Documentation/pe.JPG?raw=true)
 
 
 1-13 numbers are given as the input for identifying prime numbers.
