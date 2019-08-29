@@ -72,4 +72,4 @@ We start with i=0 and w an integer we see the modulus by 1 and if answer is 0 th
 3.This is the output for displaying prime numbers.
 
 
-![](https://github.com/Joshmitha307/BDP/blob/master/ICP%202/Documentation/po.png?raw=true)
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%202/Documentation/Screen%20Shot%202019-08-28%20at%2011.53.40%20PM.png?raw=true)
