@@ -10,8 +10,6 @@
 
 ### Task : Visualization of Hadoop file with Hue
 
-### Configurations :  
-
 ### Features : Hadoop , Hive
 
 ### Input : 
