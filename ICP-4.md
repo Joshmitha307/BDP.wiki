@@ -79,15 +79,24 @@ Which country got medals for Shooting, year wise classification?
 
 ### Question 3 : Creating 3 tables movies, ratings and users and performing queries on it.
 
+Create 3 tables called movies, ratings and users. Load the data into tables.
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/movies1.png?raw=true)
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/movies2.png?raw=true)
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/movies3.png?raw=true)
 
+For movies table: List all movies with genre of movie is “Action” and “Drama”
+
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/movies4.png?raw=true)
 
+For Ratings table:List movie ids of all movies with rating equal to 5.
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/movies5.png?raw=true)
+
+Find top 11 average rated "Action" movies with descending order of rating.
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%204/Documentation/Screen%20Shot%202019-09-16%20at%208.39.58%20PM.png?raw=true)
 
