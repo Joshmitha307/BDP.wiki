@@ -1,20 +1,20 @@
-Name : Joshmitha Tammareddy
+### Name : Joshmitha Tammareddy
 
-Class id : 25
+### Class id : 25
 
-Mail : jtgc3@mail.umkc.edu
-
-**************
-
-Topic : Sqoop
+### Mail : jtgc3@mail.umkc.edu
 
 **************
 
-Task : Using Sqoop to import and export tables.
+### Topic : Sqoop
+
+**************
+
+### Task : Using Sqoop to import and export tables.
 
 ***************
 
-Task 1 : Import and export mySQL tables to HDFS
+### Task 1 : Import and export mySQL tables to HDFS
 
 First the mySQL service has to be started.
 
@@ -62,7 +62,7 @@ After exporting it you can see it in mysql.
 
 ***********************
 
-Task 3 : Performing queries on a database.
+### Task 3 : Performing queries on a database.
 
 Using the stocks data and a table is created in hive and data is loaded into it.
 
@@ -79,13 +79,13 @@ Create a table in mysql so that we can export the hive table to mysql using sqoo
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3f.png?raw=true)
 
 
-Computing statistics
+### Computing statistics
 
 It shows the time taken to analyze the data by performing mapreduce tasks
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3g.png?raw=true)
 
-Wordcount
+### Wordcount
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3h.png?raw=true)
 
@@ -93,8 +93,44 @@ Wordcount
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3j.png?raw=true)
 
-Identifying patterns
+### Identifying patterns
+
+a. Top 10 values for ibm stocks
+
+Displaying the date which is ordered by value5 in the descending order
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3k.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3l.png?raw=true)
 
 
+b. To identify the stocks where the difference between open and close prices is less than 2.
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3m.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3n.png?raw=true)
+
+c. To identify stock with the maximum volume(val5) and show it's adjusted closing price(val6), closing price(val4).
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3o.png?raw=true)
+
+d. Using regular expression to identify a given input.
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/3p.png?raw=true)
+
+********************
+
+### Bonus : 
+
+Saving queries results into a hive table.
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Bonus1.png?raw=true)
 
 
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Bonus2.png?raw=true)
+
+Check the table wordcount using the query select * from wordcount.
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Bonus3.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Bonus4.png?raw=true)
