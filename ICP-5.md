@@ -62,6 +62,11 @@
 
 ***********************
 
+
+### Task 2 : 
+
+*****************
+
 ### Task 3 : Performing queries on a database.
 
 **Using the stocks data and a table is created in hive and data is loaded into it.**
