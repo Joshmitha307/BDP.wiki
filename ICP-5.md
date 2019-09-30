@@ -63,7 +63,17 @@
 ***********************
 
 
-### Task 2 : 
+### Task 2 : Exporting files from hive to mysql
+
+Here the main task is to create a table in hive and export it to mysql. Stocks table is exported.
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-21%20at%205.39.41%20PM.png?raw=true)
+
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-21%20at%205.42.13%20PM.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/ICP%205/Documentation/Screen%20Shot%202019-09-21%20at%205.42.25%20PM.png?raw=true)
+
 
 *****************
 
