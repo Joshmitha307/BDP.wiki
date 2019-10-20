@@ -38,11 +38,14 @@
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP%201/Documentation/3.JPG?raw=true)
 
-Task 2 : Secondary Sorting
+**Task 2 : Secondary Sorting**
+
+**Secondary sorting is used to sort the values in the reducer phase.**
+
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP%201/Documentation/4.JPG?raw=true)
 
-Here we split the input by "," and used the map, after then we used groupbykey, mapvalues in the reducer phase.
+**Here we split the input by "," and used the map, after then we used groupbykey, mapvalues in the reducer phase.**
 
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP%201/Documentation/5.JPG?raw=true)
