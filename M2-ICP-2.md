@@ -26,6 +26,8 @@
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/output2.png?raw=true)
 
+### Using SortBy Method : 
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/merge%20sortby.png?raw=true)
 
 
