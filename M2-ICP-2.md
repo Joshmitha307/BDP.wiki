@@ -46,9 +46,7 @@
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/Screen%20Shot%202019-10-22%20at%206.22.29%20PM.png?raw=true)
 
-![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/Screen%20Shot%202019-10-
-22%20at%206.22.37%20PM.png?raw=true)
-
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/Screen%20Shot%202019-10-22%20at%206.22.37%20PM.png?raw=true)
 
 ### build.sbt
 
