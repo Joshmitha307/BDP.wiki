@@ -10,7 +10,13 @@
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/Screen%20Shot%202019-10-22%20at%206.19.40%20PM.png?raw=true)
 
+### build.sbt
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/build.sbt.png?raw=true)
+
+
+### Code for Merge Sort
+
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/merge%201.png?raw=true)
 
@@ -21,6 +27,8 @@
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/merge4.png?raw=true)
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/merge5.png?raw=true)
+
+### Output
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/output1.png?raw=true)
 
@@ -41,10 +49,18 @@
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/Screen%20Shot%202019-10-
 22%20at%206.22.37%20PM.png?raw=true)
 
+
+### build.sbt
+
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/build2.png?raw=true)
+
+### Code for BFS and DFS
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/DFS1.png?raw=true)
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/DFS2.png?raw=true)
+
+### Output
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP2/Documentation/DFS%20output.png?raw=true)
