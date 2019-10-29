@@ -99,6 +99,7 @@
 
 ### Write a parseLine method to split the comma-delimited row and create a Data frame.
 
+**We split the fields using timestamp, age and no emply and display all the three fields together.**
 
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP3/Documentation/parse%20line.png?raw=true)
