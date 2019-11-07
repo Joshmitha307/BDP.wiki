@@ -22,9 +22,12 @@
 
 **For the wordcount of these log files we are using the streaming.py . We set the Spark and Hadoop environment paths and each log file is passed and wordcount is done.**
 
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP4/Documentation/streaming.png?raw=true)
 
+
 **First execute streaming.py and then file.py**
+
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP4/Documentation/fileoutput.PNG?raw=true)
 
