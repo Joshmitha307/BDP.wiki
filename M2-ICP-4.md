@@ -35,7 +35,9 @@
 
 ### Task 2 : Spark Streaming for TCP Socket: 
 
-**For wordcount using Tcp socket we give the port address. Then start it in the command prompt using netcat and then execute wordcount.py. We can give any data in the command prompt whose output i.e wordcount is returnedwhile executing wordcount.py. It also shows at which time text is entered and then the wordcount. **
+ ### For wordcount using Tcp socket we give the port address. Then start it in the command prompt using netcat and then execute wordcount.py. 
+
+ ### We can give any data in the command prompt whose output i.e wordcount is returnedwhile executing wordcount.py. It also shows at which time text is entered and then the wordcount. 
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP4/Documentation/wordcount.png?raw=true)
 
