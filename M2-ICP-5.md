@@ -61,7 +61,7 @@ Vertices are created from both the data sets.
 
 The Output data frames are shown.
 
-**Input  : **
+**Input  :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/1.png?raw=true)
 
@@ -77,7 +77,7 @@ The Output data frames are shown.
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/show.png?raw=true)
 
-**Output : **
+**Output :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/vertices%20output.png?raw=true)
 
@@ -93,7 +93,7 @@ The Output data frames are shown.
 
 **7. Vertex in-Degree**
 
-**Input : **
+**Input :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/indegrees.png?raw=true)
 
@@ -107,7 +107,7 @@ The Output data frames are shown.
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/outdegrees.png?raw=true)
 
-**Output : **
+**Output :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/outdegree%20output.png?raw=true)
 
@@ -116,11 +116,62 @@ The Output data frames are shown.
 
 The motif findings is nothing but finding the sub-graphs which can be traversed in either ways. Here, the pattern which is considered is 'a to b' and 'b to a'.
 
-**Input : **
+**Input :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/motifs.png?raw=true)
 
-**Output : **
+**Output :**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/motifs%20output.png?raw=true)
 
+****************************
+
+### Bonus : 
+
+**1. Vertex degree**
+
+**Input** :
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/vertex%20degree.png?raw=true)
+
+**Output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/vertex%20degree%20output.png?raw=true)
+
+**2. What are the most common destinations in the dataset from location to location**
+
+
+This is  done using the groupby function and set the limit to 10 inorder to display the top 10 common destinations.
+
+**Input :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/common%20dest.png?raw=true)
+
+**Output :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/common%20dest%20output.png?raw=true)
+
+
+**3. What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.**
+
+It is implemented using the join operation.
+
+**Input :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/high%20few.png?raw=true)
+
+**Output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/high%20%20few%20output.png?raw=true)
+
+**4. Save graphs generated to a file**
+
+The graphs that are generated for both the vertices and the edges are stored in a separate vertices and edges folder called Graphs1.
+
+**Input :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/save.png?raw=true)
+
+**Output :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP5/Documentation/save%20output.png?raw=true)
