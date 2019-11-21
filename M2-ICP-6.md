@@ -19,6 +19,8 @@
 
 **Input :**
 
+**trips.csv and station.csv files are imported and data frames are created. A temporary view is created to store them as Trips and Stations.The station vertices and trips edges are renamed and total edges, vertices, stations are displayed.**
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/input.png?raw=true) 
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/schema.png?raw=true)
@@ -37,6 +39,8 @@
 
 **Input :**
 
+**We find the triangle count in the station graph for all vertices and display them.**
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/triangle%20count.png?raw=true)
 
 **Output :**
@@ -46,6 +50,9 @@
 **3. Find Shortest Paths w.r.t. Landmarks**
 
 **Input :**
+
+
+**Two landmarks Japantown and Santa Clara County Civic Centre are selected and shortest paths are found.**
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/shortest.png?raw=true)
 
@@ -60,6 +67,10 @@
 
 **Input :** 
 
+
+**The probability is reset from 0.15 to 0.01.**
+
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/page%20rank.png?raw=true)
 
 **Output :**
@@ -71,7 +82,7 @@
 **5. Save graphs generated to a file**
 
 
-**The graphs that are generated for both the vertices and the edges are to be stored in a separate vertices and edges folder.**
+**The graphs that are generated for both the vertices and the edges are to be stored in a separate vertices and edges folder. It is stored in Graphs2 folder.**
 
 **Input:** 
 
@@ -92,6 +103,9 @@
 
 **Input :** 
 
+**Maximum 5 iterations are done and id, label columns are displayed.**
+
+
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20ICP6/Documentation/label%20propagation.png?raw=true)
 
 **Output :**
@@ -104,6 +118,8 @@
 
 
 **This algorithm finds the shortest path from one vertex to another vertex.**
+
+**We perform BFS for those elements with id = Japantown to dock count value less than 15**
 
 **Input :**
 
