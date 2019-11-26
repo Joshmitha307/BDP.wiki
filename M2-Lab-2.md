@@ -84,6 +84,16 @@
 
 *****************************
 
+**Task 3 :**
+
+**Aim :** Perform Word-Count on Twitter Streaming Data using Spark.
+
+**Input :** 
+
+**Output :** 
+
+*******************************
+
 **Task 4 :** 
 
 **Aim :** 
