@@ -124,7 +124,7 @@
 
 ![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20output4.png?raw=true)
 
-2. State importance of using graphx on the chosen dataset.
+**2. State importance of using graphx on the chosen dataset.**
 
 
 **For group-data in scala**,
@@ -134,6 +134,17 @@ GraphX unifies ETL, exploratory analysis, and iterative graph computation within
 Graphx is mainly used for distributed processing of graphs. For example, where a graph is very large with huge no:of vertices and edges then it is difficult to process on a single state machine. Then we need to use parallel computation. Here, we used group-id to produce vertices and group-1, group-2 taken from the dataset which is used to produce edges for the graphs. In the final step a graph is produced as shown above in the code screenshots.
 
 
+********************************
+
+**Work Contribution :**
+
+**Joshmitha Tammareddy :** 4 queries and 1 RDD query for Task 2 , mapper code for facebook mutual friends and its corresponding mapper output for Task 1, socket listening program for twitter word count for Task 3.
+
+**Pravalhika Kampally :** 3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, twitter word count program and the developer access keys for Task 3.
+
+**Rupesh Sai Ram :** 3 queries and 2 RDD queries for Task 2 ,reducer code for facebook mutual friends and its corresponding reducer output Task 1, socket listening program for twitter word count for Task 3.
+
+**Task 4:**  done together by everyone
 
 ********************************
 
