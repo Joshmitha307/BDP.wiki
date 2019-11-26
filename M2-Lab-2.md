@@ -1,0 +1,123 @@
+### Team Member 1 : Joshmitha Tammareddy
+
+### Class id : 25
+
+### Team Member 2 : Pravalhika Kampally
+
+### Class id : 
+
+### Team Member 3 : Rupesh Sai Ram Doddala
+
+*********************
+
+**Task 1 :** 
+
+**Aim** : **To implement MapReduce algorithm for finding Facebook common friends problem and run the MapReduce job on Apache Spark.**
+
+**Algorithm :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/Algorithm.png?raw=true) 
+
+**Input :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/build.sbt.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/t1%20input.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/t1%20input.png?raw=true)
+
+**Output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/t1%20output.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/1/t1%20part0000.png?raw=true)
+
+*************************************
+
+**Task 2 :**
+
+**Aim :** 
+
+**1. To create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20input.png?raw=true)
+
+**2. Perform 10 intuitive questions in Dataset and Perform any 5 queries in Spark RDD’s and Spark Data Frames.**
+
+**Input :** 
+
+**Queries :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/Queries%201.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/Queries%202.png?raw=true)
+
+**RDD's :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/RDD%201.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/RDD%202.png?raw=true)
+
+**Output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output1.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output2.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output3.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output4.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output5.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output6.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output7.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output8.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output9.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output10.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/2/t2%20output11.png?raw=true)
+
+*****************************
+
+**Task 4 :** 
+
+**Aim :** 
+
+**1. Perform Page Rank**
+
+**We have taken group-edges and meta-groups from kaggle repository where the code is written in scala.**
+
+**Input :**
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20input1.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20input2.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20input3.png?raw=true)
+
+**Output :** 
+
+**Schema output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/schema%20output.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20output1.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20output2.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20output3.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/4/t4%20output4.png?raw=true)
+
+********************************
+
+**References :** 
+
+1. https://stackoverflow.com/questions/52563151/pyspark-finding-friend-recommendations-for-users-based-on-mutual-friends
+2. https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html#basic-graph-and-dataframe-queries
+3. https://www.toptal.com/apache/apache-spark-streaming-twitter
