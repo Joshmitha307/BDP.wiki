@@ -90,7 +90,18 @@
 
 **Input :** 
 
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/3/3-1.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/3/3-2.png?raw=true)
+
+
 **Output :** 
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/3/3%20output1.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/3/3%20output2.png?raw=true)
+
+![](https://github.com/Joshmitha307/BDP/blob/master/M2%20Lab%202/Documentation/3/3%20output3.png?raw=true)
 
 *******************************
 
